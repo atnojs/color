@@ -53,7 +53,7 @@ if (!is_array($req)) {
 }
 
 // 3) Modelo y payload
-$model = (string) ($req['model'] ?? 'gemini-3-pro-image-preview');
+$model = (string) ($req['model'] ?? 'gemini-3.1-flash-image-preview');
 
 $endpoint = "https://generativelanguage.googleapis.com/v1beta/models/{$model}:generateContent?key={$API_KEY}";
 
